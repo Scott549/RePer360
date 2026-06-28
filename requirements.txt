@@ -1,0 +1,9 @@
+# Core runtime, matched to the local depthanything environment.
+torch==2.7.1
+torchvision==0.22.1
+numpy==1.26.4
+opencv-python==4.9.0.80
+matplotlib==3.8.4
+einops==0.8.1
+pillow==10.3.0
+tensorboard==2.20.0
