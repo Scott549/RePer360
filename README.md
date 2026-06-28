@@ -2,7 +2,7 @@
 
 Official source code for **RePer360**, a 360-degree depth-estimation method accepted by **ECCV 2026**.
 
-This repository keeps the release focused on the depth-estimation task: model code, training, validation, inference, datasets, losses, and metrics. Datasets, checkpoints, raw predictions, point clouds, and experiment outputs are ignored by default.
+This repository keeps the release focused on the depth-estimation task: model code, training, validation, inference, datasets, losses, and metrics. 
 
 ## Highlights
 
