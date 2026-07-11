@@ -22,7 +22,12 @@ conda activate reper360
 pip install -r requirements.txt
 ```
 
-Model weights will be released after the download folder is finalized. Once available, place the downloaded files under `checkpoint/`. The common file names used by the scripts are:
+Pretrained model weights are available from either of the following mirrors:
+
+- [Google Drive](https://drive.google.com/drive/folders/1NGn0T32ibnMnLm2ZCKBvwHlBGJNHgX15?hl=zh-cn)
+- [Hugging Face](https://huggingface.co/ZSBD/RePer-360)
+
+Download the required checkpoint files and place them under `checkpoint/`. The common file names used by the scripts are:
 
 | Checkpoint | Use |
 | --- | --- |
